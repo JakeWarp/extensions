@@ -1,7 +1,7 @@
 // Name: aOS Utilities
 // ID: aosUtil
 // Description: Clock, date, screen size, battery, notifications, theme, volume, clipboard, and links for aOS.
-// By: aOS Team (student developers)
+// By: aOS Project
 // License: MIT
 //
 // Usage: Battery, notifications, and clipboard depend on the browser and may ask for permission.
