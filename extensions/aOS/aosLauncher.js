@@ -1,7 +1,7 @@
 // Name: aOS Launcher
 // ID: aosLauncher
 // Description: Register apps, launch and quit them, and show a start menu and taskbar.
-// By: aOS Team (student developers)
+// By: aOS Project
 // License: MIT
 //
 // Usage: "register app" once per app, then "launch app" to get a process id.
