@@ -1,7 +1,7 @@
 {
-  "name": "@turbowarp/extensions",
+  "name": "@jakewarp/extensions",
   "version": "0.0.1",
-  "description": "Unsandboxed extensions for TurboWarp",
+  "description": "Unsandboxed extensions for JakeWarp",
   "exports": {
     "./builder": "./development/builder.js"
   },
