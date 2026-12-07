@@ -1,0 +1,10 @@
+[
+  // This file supports comments
+  "aOS/aosFiles",
+  "aOS/aosInput",
+  "aOS/aosLauncher",
+  "aOS/aosProc",
+  "aOS/aosSettings",
+  "aOS/aosUtil",
+  "aOS/aosWindows"
+]
